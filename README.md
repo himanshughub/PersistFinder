@@ -10,7 +10,7 @@ Copy and paste the script in the CrowdStrike RTR "Edit & run scripts" box and ru
 ```-Timeout="800" ```
 
 # Important Note
-In the beginning of the script (Line 6), make sure to enter the common PUP/Malicious file name in the keyword field shown below for which you want to search persistence for before running the script.
+In the beginning of the script (Line 6), make sure to enter the common PUP/Malicious file name in the keyword placeholder field shown below for which you want to search persistence for before running the script.
 
 ```$keyword = "<FILE_NAME_GOES_HERE>"```
 
